@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Physics Lab Data | Unit 4</title>
+    <style>
+        body { background: #000; color: #0f0; font-family: monospace; text-align: center; padding: 50px; }
+        .btn { border: 1px solid #0f0; background: none; color: #0f0; padding: 20px; cursor: pointer; font-weight: bold; }
+        .btn:hover { background: #0f0; color: #000; }
+    </style>
+</head>
+<body>
+    <h1>PHL_DISTRICT_LAB_REPORT_4.1.222</h1>
+    <p>All sensors calibrated. Connection integrity: 100%</p>
+    <br>
+    <button class="btn" onclick="launch()">INITIALIZE RESEARCH MODULE</button>
+
+    <script>
+    function launch() {
+        var win = window.open('about:blank', '_blank');
+        // YOU MUST REPLACE THIS WITH YOUR RENDER PROXY LINK
+        var url = "https://your-proxy-link.onrender.com"; 
+        var iframe = win.document.createElement('iframe');
+        iframe.style.width = "100%"; iframe.style.height = "100%";
+        iframe.style.border = "none"; iframe.style.position = "fixed";
+        iframe.style.top = "0"; iframe.style.left = "0";
+        iframe.src = url;
+        win.document.body.appendChild(iframe);
+    }
+    </script>
+</body>
+</html>
